@@ -282,10 +282,10 @@ class DatabaseService {
   // ==========================================
 
   async registerGuest(leaderData, companions = [], tempLockId = null, options = {}) {
-    // Validar fecha límite de registros (15 de Diciembre de 2026 inclusive)
-    const deadlineIso = (this.config.EVENT && this.config.EVENT.RSVP_DEADLINE_ISO) || "2026-12-15T23:59:59-05:00";
+    // Validar fecha límite de registros (10 de Diciembre de 2026 inclusive)
+    const deadlineIso = (this.config.EVENT && this.config.EVENT.RSVP_DEADLINE_ISO) || "2026-12-10T23:59:59-05:00";
     if (!options.isAdmin && Date.now() > new Date(deadlineIso).getTime()) {
-      throw new Error(`El plazo oficial para confirmar asistencia finalizó el ${this.config.EVENT.RSVP_DEADLINE_STR || "15 de Diciembre de 2026"}.`);
+      throw new Error(`El plazo oficial para confirmar asistencia finalizó el ${this.config.EVENT.RSVP_DEADLINE_STR || "10 de Diciembre de 2026"}.`);
     }
 
     const totalPeople = 1 + companions.length;
