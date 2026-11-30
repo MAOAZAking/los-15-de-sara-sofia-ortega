@@ -129,8 +129,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       vacanciesCountEl.innerHTML = `<span class="spinner" style="width:12px;height:12px;display:inline-block;border-width:2px;margin-right:6px;"></span>Consultando...`;
     }
 
-    // Verificar si ya venció el plazo de confirmación (25 de Noviembre de 2026 inclusive)
-    const deadlineIso = (config.EVENT && config.EVENT.RSVP_DEADLINE_ISO) || "2026-11-25T23:59:59-05:00";
+    // Verificar si ya venció el plazo de confirmación (15 de Diciembre de 2026 inclusive)
+    const deadlineIso = (config.EVENT && config.EVENT.RSVP_DEADLINE_ISO) || "2026-12-15T23:59:59-05:00";
     const deadlineExceeded = Date.now() > new Date(deadlineIso).getTime();
 
     const deadlineNotice = document.getElementById("deadline-expired-notice");
@@ -190,9 +190,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (mainRsvpBtn) {
     mainRsvpBtn.addEventListener("click", async () => {
       // Validar fecha límite
-      const deadlineIso = (config.EVENT && config.EVENT.RSVP_DEADLINE_ISO) || "2026-11-25T23:59:59-05:00";
+      const deadlineIso = (config.EVENT && config.EVENT.RSVP_DEADLINE_ISO) || "2026-12-15T23:59:59-05:00";
       if (Date.now() > new Date(deadlineIso).getTime()) {
-        window.showTopNotice("El plazo de confirmación de asistencia finalizó el 25 de Noviembre.", "warning", 5000);
+        window.showTopNotice("El plazo de confirmación de asistencia finalizó el 15 de Diciembre.", "warning", 5000);
         return;
       }
 
