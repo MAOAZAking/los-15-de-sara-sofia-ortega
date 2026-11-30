@@ -488,7 +488,20 @@
     },
     {
       "slot": 29,
-      "guest": null
+      "guest": {
+        "code": "SARA15-3VNNXG",
+        "name": "Kimberly Trujillo",
+        "document": "67041439",
+        "email": "lizethhannah2@gmail.com",
+        "is_leader": true,
+        "group_id": "GRP-MX3Q1I15-9TD",
+        "leader_name": "Kimberly Trujillo",
+        "leader_document": "67041439",
+        "registered_at": "2026-11-30T20:29:25.769Z",
+        "slot_number": 29,
+        "checked_in": false,
+        "checked_in_at": null
+      }
     },
     {
       "slot": 30,
@@ -1194,6 +1207,22 @@
       "leader_document": "1111553499",
       "registered_at": "2026-11-30T04:12:06.033Z",
       "slot_number": 28,
+      "checked_in": false,
+      "checked_in_at": null,
+      "status": "active",
+      "companions_registered": []
+    },
+    {
+      "code": "SARA15-3VNNXG",
+      "name": "Kimberly Trujillo",
+      "document": "67041439",
+      "email": "lizethhannah2@gmail.com",
+      "is_leader": true,
+      "group_id": "GRP-MX3Q1I15-9TD",
+      "leader_name": "Kimberly Trujillo",
+      "leader_document": "67041439",
+      "registered_at": "2026-11-30T20:29:25.769Z",
+      "slot_number": 29,
       "checked_in": false,
       "checked_in_at": null,
       "status": "active",
