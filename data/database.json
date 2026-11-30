@@ -437,7 +437,20 @@
     },
     {
       "slot": 26,
-      "guest": null
+      "guest": {
+        "code": "SARA15-NCNLMQ",
+        "name": "Víctor Leandro Otero Garcia",
+        "document": "1106519988",
+        "email": "vleandro.otero00@gmail.com",
+        "is_leader": true,
+        "group_id": "GRP-MX2MESF8-WB2",
+        "leader_name": "Víctor Leandro Otero Garcia",
+        "leader_document": "1106519988",
+        "registered_at": "2026-11-30T02:00:01.124Z",
+        "slot_number": 26,
+        "checked_in": false,
+        "checked_in_at": null
+      }
     },
     {
       "slot": 27,
@@ -1107,6 +1120,22 @@
       "leader_document": "1130681628",
       "registered_at": "2026-11-16T23:02:11.049Z",
       "slot_number": 25,
+      "checked_in": false,
+      "checked_in_at": null,
+      "status": "active",
+      "companions_registered": []
+    },
+    {
+      "code": "SARA15-NCNLMQ",
+      "name": "Víctor Leandro Otero Garcia",
+      "document": "1106519988",
+      "email": "vleandro.otero00@gmail.com",
+      "is_leader": true,
+      "group_id": "GRP-MX2MESF8-WB2",
+      "leader_name": "Víctor Leandro Otero Garcia",
+      "leader_document": "1106519988",
+      "registered_at": "2026-11-30T02:00:01.124Z",
+      "slot_number": 26,
       "checked_in": false,
       "checked_in_at": null,
       "status": "active",
