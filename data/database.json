@@ -522,7 +522,20 @@
     },
     {
       "slot": 31,
-      "guest": null
+      "guest": {
+        "code": "SARA15-UYX57M",
+        "name": "Mariana Ceballos",
+        "document": "1109674957",
+        "email": "marianaceru28@gmail.com",
+        "is_leader": true,
+        "group_id": "GRP-MXAOQG4N-DDF",
+        "leader_name": "Mariana Ceballos",
+        "leader_document": "1109674957",
+        "registered_at": "2026-12-05T17:27:13.703Z",
+        "slot_number": 31,
+        "checked_in": false,
+        "checked_in_at": null
+      }
     },
     {
       "slot": 32,
@@ -1252,6 +1265,22 @@
       "leader_document": "1105386698",
       "registered_at": "2026-11-30T22:01:32.530Z",
       "slot_number": 30,
+      "checked_in": false,
+      "checked_in_at": null,
+      "status": "active",
+      "companions_registered": []
+    },
+    {
+      "code": "SARA15-UYX57M",
+      "name": "Mariana Ceballos",
+      "document": "1109674957",
+      "email": "marianaceru28@gmail.com",
+      "is_leader": true,
+      "group_id": "GRP-MXAOQG4N-DDF",
+      "leader_name": "Mariana Ceballos",
+      "leader_document": "1109674957",
+      "registered_at": "2026-12-05T17:27:13.703Z",
+      "slot_number": 31,
       "checked_in": false,
       "checked_in_at": null,
       "status": "active",
